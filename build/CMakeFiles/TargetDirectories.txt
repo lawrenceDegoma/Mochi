@@ -1,0 +1,3 @@
+/Users/lawrence/Mochi/build/CMakeFiles/Mochi.dir
+/Users/lawrence/Mochi/build/CMakeFiles/edit_cache.dir
+/Users/lawrence/Mochi/build/CMakeFiles/rebuild_cache.dir
