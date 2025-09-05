@@ -1,0 +1,66 @@
+# =====================
+# Prerequisites / compiled files
+# =====================
+*.d
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.so
+*.dylib
+*.dll
+*.mod
+*.smod
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.dwo
+
+# =====================
+# CMake / Build files
+# =====================
+/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# =====================
+# Arduino / Embedded files
+# =====================
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+
+# =====================
+# IDE / Editor files
+# =====================
+.vscode/
+*.code-workspace
+*.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Backup / temp files
+# =====================
+*~
+*.tmp
+*.swp
+*.bak
